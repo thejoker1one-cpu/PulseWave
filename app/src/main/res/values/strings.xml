@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PulseWave</string>
+    <string name="app_subtitle">Интеллектуальный аудиоплеер</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_search">Поиск</string>
+    <string name="nav_library">Медиатека</string>
+    <string name="nav_ai">ИИ</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Доброе утро</string>
+    <string name="greeting_afternoon">Добрый день</string>
+    <string name="greeting_evening">Добрый вечер</string>
+    <string name="greeting_night">Доброй ночи</string>
+
+    <!-- Home Sections -->
+    <string name="section_recently_played">Недавно прослушанные</string>
+    <string name="section_popular_kz">Популярное в Казахстане</string>
+    <string name="section_popular_world">Популярное в мире</string>
+    <string name="section_recommended">Рекомендовано для тебя</string>
+    <string name="section_daily_mix">Твоя ежедневная подборка</string>
+    <string name="section_genres_moods">Жанры и настроение</string>
+
+    <!-- Search -->
+    <string name="search_hint">Треки, исполнители, альбомы, жанры…</string>
+    <string name="search_recent">История запросов</string>
+    <string name="search_clear">Очистить</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_songs">Песни</string>
+    <string name="filter_artists">Исполнители</string>
+    <string name="filter_albums">Альбомы</string>
+    <string name="filter_playlists">Плейлисты</string>
+
+    <!-- Library -->
+    <string name="library_all_songs">Все песни</string>
+    <string name="library_albums">Альбомы</string>
+    <string name="library_artists">Исполнители</string>
+    <string name="library_local_files">Локальные файлы</string>
+    <string name="library_playlists">Плейлисты</string>
+    <string name="library_favorites">Избранное</string>
+    <string name="library_recent">Недавно добавленные</string>
+    <string name="library_history">История прослушивания</string>
+    <string name="library_duplicates">Поиск дубликатов</string>
+
+    <!-- Player -->
+    <string name="now_playing">Сейчас играет</string>
+    <string name="play">Воспроизвести</string>
+    <string name="pause">Пауза</string>
+    <string name="next_track">Следующий трек</string>
+    <string name="previous_track">Предыдущий трек</string>
+    <string name="shuffle">Перемешать</string>
+    <string name="repeat">Повтор</string>
+    <string name="queue">Очередь воспроизведения</string>
+    <string name="lyrics">Текст песни</string>
+    <string name="lyrics_unavailable">Текст песни недоступен</string>
+    <string name="sleep_timer">Таймер сна</string>
+    <string name="add_to_playlist">Добавить в плейлист</string>
+    <string name="favorites">Избранное</string>
+    <string name="volume">Громкость</string>
+
+    <!-- AI Recommendations -->
+    <string name="ai_title">Интеллектуальные рекомендации</string>
+    <string name="ai_subtitle">Локальный анализ на устройстве без платных API</string>
+    <string name="ai_smart_next">Умный выбор следующего трека</string>
+    <string name="ai_auto_playlists">Автоматические плейлисты</string>
+    <string name="ai_mood_selection">Подбор по настроению</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_language">Язык интерфейса</string>
+    <string name="settings_theme">Тема интерфейса</string>
+    <string name="settings_cover_quality">Качество обложек</string>
+    <string name="settings_playback">Настройки воспроизведения</string>
+    <string name="settings_autoplay">Автоматическое воспроизведение</string>
+    <string name="settings_recommendations">Настройки рекомендаций</string>
+    <string name="settings_notifications">Уведомления</string>
+    <string name="settings_about">О приложении</string>
+
+    <!-- Common -->
+    <string name="demo_badge">DEMO</string>
+    <string name="local_badge">ЛОКАЛЬНЫЙ</string>
+    <string name="back">Назад</string>
+    <string name="more_options">Дополнительно</string>
+    <string name="no_track_selected">Выберите композицию</string>
+    <string name="stage_foundation_ready">Фундамент архитектуры готов</string>
+    <string name="home_cat_all">Все</string>
+    <string name="home_cat_kz">Казахстан</string>
+    <string name="home_cat_world">Мир</string>
+    <string name="home_cat_moods">Настроение</string>
+    <string name="home_cat_local">Локальные</string>
+    <string name="artist_popular_tracks">Популярные композиции</string>
+    <string name="artist_albums">Альбомы и дискография</string>
+    <string name="artist_follow">В избранное</string>
+    <string name="artist_following">В избранном</string>
+    <string name="artist_demo_note">Демонстрационный профиль каталога (без реальной коммерческой аудиозаписи)</string>
+    <string name="search_nothing_found">Ничего не найдено</string>
+    <string name="search_browse_genres">Жанры и настроение</string>
+    <string name="sort_title">По названию</string>
+    <string name="sort_artist">По исполнителю</string>
+    <string name="sort_duration">По длительности</string>
+    <string name="sort_recent">Сначала новые</string>
+    <string name="local_empty_title">Локальные аудиофайлы пока не просканированы</string>
+    <string name="local_empty_subtitle">Сканирование памяти телефона через MediaStore и воспроизведение через Media3 будут подключены на Этапе 3.</string>
+    <string name="tracks_count">%1$d трек(ов)</string>
+</resources>

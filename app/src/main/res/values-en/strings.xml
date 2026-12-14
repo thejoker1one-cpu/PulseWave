@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PulseWave</string>
+    <string name="app_subtitle">Intelligent Audio Player</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_ai">AI</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="greeting_night">Good night</string>
+
+    <!-- Home Sections -->
+    <string name="section_recently_played">Recently played</string>
+    <string name="section_popular_kz">Popular in Kazakhstan</string>
+    <string name="section_popular_world">Popular worldwide</string>
+    <string name="section_recommended">Recommended for you</string>
+    <string name="section_daily_mix">Your daily mix</string>
+    <string name="section_genres_moods">Genres &amp; Moods</string>
+
+    <!-- Search -->
+    <string name="search_hint">Songs, artists, albums, genres…</string>
+    <string name="search_recent">Recent searches</string>
+    <string name="search_clear">Clear</string>
+    <string name="filter_all">All</string>
+    <string name="filter_songs">Songs</string>
+    <string name="filter_artists">Artists</string>
+    <string name="filter_albums">Albums</string>
+    <string name="filter_playlists">Playlists</string>
+
+    <!-- Library -->
+    <string name="library_all_songs">All Songs</string>
+    <string name="library_albums">Albums</string>
+    <string name="library_artists">Artists</string>
+    <string name="library_local_files">Local Files</string>
+    <string name="library_playlists">Playlists</string>
+    <string name="library_favorites">Favorites</string>
+    <string name="library_recent">Recently Added</string>
+    <string name="library_history">Listening History</string>
+    <string name="library_duplicates">Duplicate Finder</string>
+
+    <!-- Player -->
+    <string name="now_playing">Now Playing</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next_track">Next track</string>
+    <string name="previous_track">Previous track</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="repeat">Repeat</string>
+    <string name="queue">Playback Queue</string>
+    <string name="lyrics">Lyrics</string>
+    <string name="lyrics_unavailable">Lyrics unavailable</string>
+    <string name="sleep_timer">Sleep Timer</string>
+    <string name="add_to_playlist">Add to playlist</string>
+    <string name="favorites">Favorites</string>
+    <string name="volume">Volume</string>
+
+    <!-- AI Recommendations -->
+    <string name="ai_title">Intelligent Recommendations</string>
+    <string name="ai_subtitle">On-device music intelligence with zero paid APIs</string>
+    <string name="ai_smart_next">Smart next track</string>
+    <string name="ai_auto_playlists">Auto-generated playlists</string>
+    <string name="ai_mood_selection">Pick by mood</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">App language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_cover_quality">Artwork quality</string>
+    <string name="settings_playback">Playback settings</string>
+    <string name="settings_autoplay">Autoplay</string>
+    <string name="settings_recommendations">Recommendation settings</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_about">About</string>
+
+    <!-- Common -->
+    <string name="demo_badge">DEMO</string>
+    <string name="local_badge">LOCAL</string>
+    <string name="back">Back</string>
+    <string name="more_options">More options</string>
+    <string name="no_track_selected">Select a track</string>
+    <string name="stage_foundation_ready">Architecture foundation ready</string>
+    <string name="home_cat_all">All</string>
+    <string name="home_cat_kz">Kazakhstan</string>
+    <string name="home_cat_world">World</string>
+    <string name="home_cat_moods">Moods</string>
+    <string name="home_cat_local">Local</string>
+    <string name="artist_popular_tracks">Popular tracks</string>
+    <string name="artist_albums">Albums &amp; Discography</string>
+    <string name="artist_follow">Favorite</string>
+    <string name="artist_following">Favorited</string>
+    <string name="artist_demo_note">Demo catalog profile (no copyrighted commercial audio embedded)</string>
+    <string name="search_nothing_found">Nothing found</string>
+    <string name="search_browse_genres">Browse genres &amp; moods</string>
+    <string name="sort_title">By title</string>
+    <string name="sort_artist">By artist</string>
+    <string name="sort_duration">By duration</string>
+    <string name="sort_recent">Newest first</string>
+    <string name="local_empty_title">Local audio files not scanned yet</string>
+    <string name="local_empty_subtitle">MediaStore device scanning and Media3 real audio playback will be connected in Stage 3.</string>
+    <string name="tracks_count">%1$d track(s)</string>
+</resources>

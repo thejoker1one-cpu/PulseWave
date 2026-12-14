@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PulseWave</string>
+    <string name="app_subtitle">Зияткерлік аудиоплеер</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Басты</string>
+    <string name="nav_search">Іздеу</string>
+    <string name="nav_library">Медиатека</string>
+    <string name="nav_ai">ЖИ</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Қайырлы таң</string>
+    <string name="greeting_afternoon">Қайырлы күн</string>
+    <string name="greeting_evening">Қайырлы кеш</string>
+    <string name="greeting_night">Қайырлы түн</string>
+
+    <!-- Home Sections -->
+    <string name="section_recently_played">Жақында тыңдалғандар</string>
+    <string name="section_popular_kz">Қазақстанда танымал</string>
+    <string name="section_popular_world">Әлемде танымал</string>
+    <string name="section_recommended">Сізге ұсынылған</string>
+    <string name="section_daily_mix">Күнделікті жинағыңыз</string>
+    <string name="section_genres_moods">Жанрлар мен көңіл-күй</string>
+
+    <!-- Search -->
+    <string name="search_hint">Әндер, орындаушылар, альбомдар, жанрлар…</string>
+    <string name="search_recent">Іздеу тарихы</string>
+    <string name="search_clear">Тазалау</string>
+    <string name="filter_all">Барлығы</string>
+    <string name="filter_songs">Әндер</string>
+    <string name="filter_artists">Орындаушылар</string>
+    <string name="filter_albums">Альбомдар</string>
+    <string name="filter_playlists">Плейлисттер</string>
+
+    <!-- Library -->
+    <string name="library_all_songs">Барлық әндер</string>
+    <string name="library_albums">Альбомдар</string>
+    <string name="library_artists">Орындаушылар</string>
+    <string name="library_local_files">Жергілікті файлдар</string>
+    <string name="library_playlists">Плейлисттер</string>
+    <string name="library_favorites">Таңдаулылар</string>
+    <string name="library_recent">Жақында қосылғандар</string>
+    <string name="library_history">Тыңдау тарихы</string>
+    <string name="library_duplicates">Көшірмелерді іздеу</string>
+
+    <!-- Player -->
+    <string name="now_playing">Қазір ойнап тұр</string>
+    <string name="play">Ойнату</string>
+    <string name="pause">Кідірту</string>
+    <string name="next_track">Келесі трек</string>
+    <string name="previous_track">Алдыңғы трек</string>
+    <string name="shuffle">Араластыру</string>
+    <string name="repeat">Қайталау</string>
+    <string name="queue">Ойнату кезегі</string>
+    <string name="lyrics">Ән мәтіні</string>
+    <string name="lyrics_unavailable">Ән мәтіні қолжетімсіз</string>
+    <string name="sleep_timer">Ұйқы таймері</string>
+    <string name="add_to_playlist">Плейлистке қосу</string>
+    <string name="favorites">Таңдаулылар</string>
+    <string name="volume">Дыбыс деңгейі</string>
+
+    <!-- AI Recommendations -->
+    <string name="ai_title">Зияткерлік ұсыныстар</string>
+    <string name="ai_subtitle">Ақылы API-сыз құрылғыдағы жергілікті талдау</string>
+    <string name="ai_smart_next">Келесі тректі ақылды таңдау</string>
+    <string name="ai_auto_playlists">Автоматты плейлисттер</string>
+    <string name="ai_mood_selection">Көңіл-күй бойынша таңдау</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Баптаулар</string>
+    <string name="settings_language">Интерфейс тілі</string>
+    <string name="settings_theme">Интерфейс тақырыбы</string>
+    <string name="settings_cover_quality">Мұқаба сапасы</string>
+    <string name="settings_playback">Ойнату баптаулары</string>
+    <string name="settings_autoplay">Автоматты ойнату</string>
+    <string name="settings_recommendations">Ұсыныстар баптауы</string>
+    <string name="settings_notifications">Хабарландырулар</string>
+    <string name="settings_about">Қосымша туралы</string>
+
+    <!-- Common -->
+    <string name="demo_badge">DEMO</string>
+    <string name="local_badge">ЖЕРГІЛІКТІ</string>
+    <string name="back">Артқа</string>
+    <string name="more_options">Қосымша</string>
+    <string name="no_track_selected">Композицияны таңдаңыз</string>
+    <string name="stage_foundation_ready">Архитектура іргетасы дайын</string>
+    <string name="home_cat_all">Барлығы</string>
+    <string name="home_cat_kz">Қазақстан</string>
+    <string name="home_cat_world">Әлем</string>
+    <string name="home_cat_moods">Көңіл-күй</string>
+    <string name="home_cat_local">Жергілікті</string>
+    <string name="artist_popular_tracks">Танымал композициялар</string>
+    <string name="artist_albums">Альбомдар мен дискография</string>
+    <string name="artist_follow">Таңдаулыға</string>
+    <string name="artist_following">Таңдаулыда</string>
+    <string name="artist_demo_note">Каталогтың демонстрациялық профилі (нақты коммерциялық аудиожазбасыз)</string>
+    <string name="search_nothing_found">Ештеңе табылмады</string>
+    <string name="search_browse_genres">Жанрлар мен көңіл-күй</string>
+    <string name="sort_title">Атауы бойынша</string>
+    <string name="sort_artist">Орындаушы бойынша</string>
+    <string name="sort_duration">Ұзақтығы бойынша</string>
+    <string name="sort_recent">Жаңалары бірінші</string>
+    <string name="local_empty_title">Жергілікті аудиофайлдар әлі сканерленген жоқ</string>
+    <string name="local_empty_subtitle">MediaStore арқылы сканерлеу және Media3 ойнату 3-кезеңде қосылады.</string>
+    <string name="tracks_count">%1$d трек</string>
+</resources>
